@@ -1,0 +1,92 @@
+
+/* Project 8 - Printer Friendly Styles */
+
+* {
+    color: black !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+}
+
+body {
+    background-color: white !important;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 12pt;
+    line-height: 1.5;
+    padding: 0;
+    margin: 0;
+}
+
+#container,
+header,
+.branding,
+main,
+section,
+.page-layout {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    float: none;
+    display: block;
+}
+
+.page-layout article,
+article {
+    width: 95%;
+    max-width: none;
+    margin: 0 auto;
+    padding: 0;
+    float: none;
+}
+
+nav,
+.page-layout nav,
+footer,
+.print-area,
+.print-button,
+.nav-links,
+#thumbs {
+    display: none !important;
+}
+
+.adventure-banner {
+    border: none;
+}
+
+h1, h2, h3 {
+    color: black;
+    break-after: avoid;
+}
+
+p {
+    text-align: left;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 8px;
+}
+
+tr, blockquote {
+    break-inside: avoid;
+}
+
+.float-left,
+.float-right {
+    float: none;
+}
+
+@page {
+    margin: 0.75in;
+}
