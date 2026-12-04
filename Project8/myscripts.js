@@ -4,14 +4,19 @@ INFO 2420 - Project 8
 External JavaScript
 */
 
+// Change a logo or print-button image.
 function swapMe(imageId, filename) {
     const image = document.getElementById(imageId);
 
     if (image) {
-        image.src = "Images/" + filename;
+        const folder = image.getAttribute("src")
+            .replace(/[^/]+$/, "");
+
+        image.src = folder + filename;
     }
 }
 
+// Adventure gallery images and descriptions.
 const adventures = [
     {
         image: "Images/Image1Lg.jpg",
@@ -35,6 +40,7 @@ const adventures = [
     }
 ];
 
+// Display the selected adventure.
 function swapImage(index) {
     const selected = adventures[index];
     const largeImage = document.getElementById("theImage");
@@ -49,10 +55,11 @@ function swapImage(index) {
     caption.textContent = selected.title;
 }
 
+// Preload gallery and rollover images.
 function preloadImages() {
     const files = [
-        "Images/logo1.svg",
-        "Images/logo2.svg",
+        "Images/logo1.jpg",
+        "Images/logo2.jpg",
         "Images/print1.jpg",
         "Images/print2.jpg",
         ...adventures.map(item => item.image)
@@ -64,16 +71,21 @@ function preloadImages() {
     });
 }
 
+// Highlight the current navigation page.
 function highlightNavigation() {
-    const currentPage = window.location.pathname.split("/").pop();
+    const currentPage = window.location.pathname
+        .split("/").pop();
 
     document.querySelectorAll("nav a").forEach(function(link) {
         if (link.getAttribute("href") === currentPage) {
             link.setAttribute("aria-current", "page");
+        } else {
+            link.removeAttribute("aria-current");
         }
     });
 }
 
+// Prepare the website when the page loads.
 window.addEventListener("DOMContentLoaded", function() {
     preloadImages();
     highlightNavigation();
