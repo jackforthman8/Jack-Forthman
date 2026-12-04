@@ -1,0 +1,197 @@
+
+/* Extreme Honeymoons - Project 8 Additions */
+
+.branding {
+    width: 100%;
+    float: none;
+}
+
+.branding p {
+    text-align: center;
+}
+
+.adventure-banner {
+    background-color: #176d78;
+    border: 3px solid #d8b77c;
+    padding: 25px 15px;
+    text-align: center;
+}
+
+.banner-title {
+    color: white;
+    font-family: Georgia, serif;
+    font-size: 24px;
+    text-align: center;
+    margin: 0;
+}
+
+.banner-subtitle {
+    color: #f4f0e8;
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-align: center;
+    margin: 10px 0 0;
+}
+
+/* Two-column template layout */
+
+.page-layout {
+    display: flex;
+    align-items: flex-start;
+    width: 100%;
+    background-image: url("Images/2colback.jpg");
+    background-repeat: repeat-y;
+    background-size: 100% auto;
+    padding: 25px 0;
+}
+
+.page-layout nav {
+    width: 24%;
+    float: none;
+    flex-shrink: 0;
+    padding: 20px 15px;
+}
+
+.page-layout article {
+    width: 76%;
+    max-width: none;
+    min-width: 0;
+    margin: 0 20px 0 0;
+    padding: 30px;
+    display: flow-root;
+}
+
+article p {
+    text-align: left;
+}
+
+article h2 {
+    border-bottom: 1px solid #d8b77c;
+    padding-bottom: 8px;
+    margin-top: 30px;
+}
+
+.float-left {
+    float: left;
+    margin: 0 20px 15px 0;
+}
+
+.float-right {
+    float: right;
+    margin: 0 0 15px 20px;
+}
+
+blockquote {
+    font-family: Georgia, serif;
+    font-style: italic;
+    color: #176d78;
+    border-left: 4px solid #d8b77c;
+    background-color: #e8ede9;
+    padding: 15px 20px;
+    margin: 20px 0;
+}
+
+.nav-links {
+    text-align: center;
+    margin-bottom: 25px;
+    font-weight: bold;
+}
+
+caption {
+    background-color: #102c3b;
+    color: white;
+    font-family: Georgia, serif;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 12px;
+}
+
+td {
+    background-color: #e8ede9;
+}
+
+article li {
+    margin-bottom: 8px;
+}
+
+.customer-tribute {
+    display: flow-root;
+    margin-bottom: 35px;
+}
+
+.coming-soon {
+    text-align: center;
+    padding: 50px 15px;
+}
+
+.coming-soon p {
+    text-align: center;
+}
+
+.print-button {
+    display: inline-block;
+}
+
+/* Splash page */
+
+.splash-page {
+    background-color: #102c3b;
+    color: #f4f0e8;
+    text-align: center;
+    overflow-x: auto;
+}
+
+.splash-page h1 {
+    color: #d8b77c;
+    letter-spacing: 3px;
+}
+
+.splash-page p {
+    text-align: center;
+}
+
+.splash-map {
+    display: block;
+    width: 700px;
+    height: 600px;
+    margin: 25px auto;
+}
+
+.splash-links {
+    text-align: center;
+    margin: 25px auto;
+}
+
+.splash-links a {
+    color: #d8b77c;
+    margin: 10px;
+}
+
+/* Mobile layout */
+
+@media screen and (max-width: 650px) {
+    .page-layout {
+        display: block;
+    }
+
+    .page-layout nav {
+        width: 100%;
+    }
+
+    .page-layout article {
+        width: auto;
+        margin: 15px;
+        padding: 20px;
+    }
+
+    .float-right,
+    .float-left {
+        float: none;
+        display: block;
+        margin: 15px auto;
+    }
+
+    .brand-name {
+        font-size: 22px;
+    }
+}
